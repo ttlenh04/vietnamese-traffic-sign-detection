@@ -1,0 +1,41 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite the published conference paper."
+title: "Vietnamese Traffic Sign Detection: Research Companion"
+type: software
+authors:
+  - family-names: Huan
+    given-names: "T. P."
+    orcid: "https://orcid.org/0009-0008-3888-6675"
+  - family-names: Lenh
+    given-names: "P. P. C."
+    orcid: "https://orcid.org/0009-0008-7562-3081"
+repository-code: "https://github.com/ttlenh04/vietnamese-traffic-sign-detection"
+keywords:
+  - Vietnamese traffic signs
+  - traffic sign detection
+  - YOLOv8
+  - Faster R-CNN
+  - advanced driver assistance systems
+preferred-citation:
+  type: conference-paper
+  title: "Vietnamese Traffic Sign Detection for Advanced Driving Assistant: Comparison Between YOLOv8 and Faster RCNN"
+  authors:
+    - family-names: Huan
+      given-names: "T. P."
+      orcid: "https://orcid.org/0009-0008-3888-6675"
+    - family-names: Lenh
+      given-names: "P. P. C."
+      orcid: "https://orcid.org/0009-0008-7562-3081"
+  collection-title: "Advances in Information and Communication Technology"
+  collection-type: proceedings
+  conference:
+    name: "International Conference on Advances in Information and Communication Technology (ICTA 2024)"
+  publisher:
+    name: Springer
+    city: Cham
+  volume: 1205
+  start: 617
+  end: 628
+  year: 2025
+  doi: "10.1007/978-3-031-80943-9_66"
+  url: "https://doi.org/10.1007/978-3-031-80943-9_66"

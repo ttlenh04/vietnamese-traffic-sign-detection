@@ -1,0 +1,8 @@
+.ipynb_checkpoints/
+.env
+data/
+datasets/
+runs/
+*.zip
+*.pt
+*.pth
