@@ -51,3 +51,5 @@ Source for the comparison and citation metadata: [Springer conference paper](htt
 ## Dataset
 
 The manuscript describes 2,634 images. An available Roboflow v8 COCO export contains 2,604 images and shares the paper's 23 sign classes. Its exact relationship to the experimental split remains unverified. The [dataset notes](DATASET.md) document class names, counts, provenance, and access.
+
+[Download the COCO ZIP (156 MB)](https://github.com/ttlenh04/vietnamese-traffic-sign-detection/releases/download/dataset-v8-coco/vietnamese-traffic-signs-roboflow-v8-coco.zip) · [Dataset release and citation](https://github.com/ttlenh04/vietnamese-traffic-sign-detection/releases/tag/dataset-v8-coco)

@@ -35,11 +35,17 @@ These are export labels grouped by the corresponding categories in the manuscrip
 
 ## Access and reuse
 
-The v8 COCO metadata lists the license as `Unknown`. The original data owner or maintainers can confirm availability and redistribution terms. The files in this repository therefore include dataset documentation only. The [Roboflow link from the v8 metadata](https://app.roboflow.com/datasets/vietnam-trafifc-sign/8) may require an account or project access.
+The [GitHub dataset release](https://github.com/ttlenh04/vietnamese-traffic-sign-detection/releases/tag/dataset-v8-coco) hosts the original Roboflow v8 COCO archive. [Download the COCO ZIP (156 MB)](https://github.com/ttlenh04/vietnamese-traffic-sign-detection/releases/download/dataset-v8-coco/vietnamese-traffic-signs-roboflow-v8-coco.zip).
+
+The archive SHA-256 is `b30ba5650dd3fd40e03a8d7af792782309d8b525f88ac76c99a464501c418849`. The original export lists its license as `Unknown`. Contact the maintainers for reuse terms. The [Roboflow link from the v8 metadata](https://app.roboflow.com/datasets/vietnam-trafifc-sign/8) may require project access.
 
 To use your own authorized export, set the notebook paths to one of these layouts.
 
 - **YOLOv8x** expects a YOLO-format `data.yaml` with valid split directories, matching label files, and the class list. Set its `path` to the absolute dataset root. For the pinned Ultralytics version, the evaluation cell writes a temporary configuration whose `val` entry points to the test split.
 - **Faster R-CNN** expects a COCO directory with `train/_annotations.coco.json` and the image files referenced by that JSON. The standard split directories are `train/`, `valid/`, and `test/`. Check category IDs and the class mapping when substituting a different export.
 
-For citations to the study, use the [published paper citation](CITATION.bib). If an authorized dataset release supplies its own citation, include that citation alongside the paper and record the version used.
+## Cite the dataset
+
+Huan, T. P., & Lenh, P. P. C. (2026). *Vietnamese Traffic Sign Detection Dataset* (Roboflow v8, COCO) [Data set]. GitHub. [Dataset release](https://github.com/ttlenh04/vietnamese-traffic-sign-detection/releases/tag/dataset-v8-coco)
+
+If you also use the study's methods or findings, cite the [published paper](CITATION.bib).
