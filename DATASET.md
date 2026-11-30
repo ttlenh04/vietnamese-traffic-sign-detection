@@ -39,7 +39,7 @@ The v8 COCO metadata lists the license as `Unknown`. The original data owner or 
 
 To use your own authorized export, set the notebook paths to one of these layouts.
 
-- **YOLOv8x** expects a YOLO-format `data.yaml` with valid split directories, matching label files, and the class list. The evaluation cell explicitly selects the test split.
+- **YOLOv8x** expects a YOLO-format `data.yaml` with valid split directories, matching label files, and the class list. Set its `path` to the absolute dataset root. For the pinned Ultralytics version, the evaluation cell writes a temporary configuration whose `val` entry points to the test split.
 - **Faster R-CNN** expects a COCO directory with `train/_annotations.coco.json` and the image files referenced by that JSON. The standard split directories are `train/`, `valid/`, and `test/`. Check category IDs and the class mapping when substituting a different export.
 
 For citations to the study, use the [published paper citation](CITATION.bib). If an authorized dataset release supplies its own citation, include that citation alongside the paper and record the version used.
